@@ -1,26 +1,29 @@
 # Kende Daniel Rethelyi
 
-Computer science student at KIT. I build AI tools and interactive software, and speak about AI in education.
+I'm a computer science student at KIT. I build AI tools, games and interactive software, and I speak about AI in education.
 
-[Portfolio](https://kendedanielrethelyi.de/) · [LinkedIn](https://www.linkedin.com/in/kende-daniel-rethelyi-b8647a363/)
+I like taking an idea far enough that someone can try it and tell me what works. My focus is the product, the experience and coordinating the work needed to get there.
 
-## Selected work
+[Portfolio](https://kendedanielrethelyi.de/) · [Projects and demos](https://kendedanielrethelyi.de/projects/) · [LinkedIn](https://www.linkedin.com/in/kende-daniel-rethelyi-b8647a363/)
+
+## Some of my work
 
 <p>
   <a href="https://github.com/LivingPixel-pixel/trackguard-localization"><img src="assets/trackguard-replay.gif" height="120" align="top" alt="TrackGuard recorded development replay with position and yaw error charts."></a>
   <a href="https://github.com/LivingPixel-pixel/CraftGPT"><img src="assets/craftgpt-wolf.png" height="120" align="top" alt="A white wolf generated with CraftGPT in a snowy Minecraft landscape."></a>
 </p>
 
-| Project | What to explore | Status |
+| Project | The idea and my part | Where it stands |
 | --- | --- | --- |
-| [TrackGuard](https://github.com/LivingPixel-pixel/trackguard-localization) | Led team and cross-tool agents through a mailbox workflow. Camera-localization replay and error/availability evidence. | Research prototype; results from same-session development laps. |
-| [CraftGPT](https://github.com/LivingPixel-pixel/CraftGPT) | Authored the mod and iterative generation pipeline with AI assistance. Describe, preview, revise and confirm placement. | [v1.0.0 experimental prerelease](https://github.com/LivingPixel-pixel/CraftGPT/releases/tag/v1.0.0). |
-| [Climate Canopy](https://github.com/LivingPixel-pixel/climate-canopy) | A local-first climate journal with documented estimates, practical experiments and a symbolic garden. | Educational beta; estimates are not a certified inventory. |
-| [AI-assisted mathematical research](https://github.com/LivingPixel-pixel/newman-polynomial-degree-obstructions) | A Newman-polynomial manuscript, exact certificates and reproducible verification tools. | AI research workflow with documented authorship and novelty limits. |
+| [CraftGPT](https://github.com/LivingPixel-pixel/CraftGPT) | Describe a Minecraft build, inspect it, revise it and confirm placement. I designed the mod and generation workflow, with AI-assisted implementation. | Experimental v1.0.0 prerelease; extensive in-game testing remains open. |
+| [TrackGuard](https://github.com/LivingPixel-pixel/trackguard-localization) | Camera-based vehicle localization. I led the team and coordinated teammates and cross-tool AI agents; geometry and fusion were team work. | Portable source, recorded same-session development replay, error charts and explicit failure cases. |
+| [GetMeOfThisRock](https://kende-daniel-rethelyi.itch.io/getmeofthisrock) | Build a spaceship while your own production turns against you. I led the project with Tim Roth and focused on playtesting, difficulty and visual consistency. | Playable Godot alpha, solo in a browser and with Windows LAN co-op. |
+| [Climate Canopy](https://github.com/LivingPixel-pixel/climate-canopy) | Turn climate questions into estimates, practical experiments and a personal journal. I set the product direction and developed it with AI assistance. | Educational beta; prototype factors and methodology are documented. |
+| [AI-assisted mathematical research](https://github.com/LivingPixel-pixel/newman-polynomial-degree-obstructions) | Test whether an AI research workflow can produce an inspectable result. I initiated and supervised it and selected the retained outputs. | A restricted Newman-polynomial result, exact certificates and reproduction tools. |
 
 ## Open-source contributions
 
-I contribute to [WattSeal](https://github.com/Daminoup88/WattSeal), a desktop energy monitor. Five merged upstream changes:
+I contribute to [WattSeal](https://github.com/Daminoup88/WattSeal), a desktop energy monitor. Five changes were merged upstream:
 
 - [German language support](https://github.com/Daminoup88/WattSeal/pull/137).
 - [Configurable process count](https://github.com/Daminoup88/WattSeal/pull/135) and [remembered close preferences](https://github.com/Daminoup88/WattSeal/pull/146).
@@ -28,8 +31,8 @@ I contribute to [WattSeal](https://github.com/Daminoup88/WattSeal), a desktop en
 
 ## How I work
 
-I use AI tools for parts of implementation and review. My project notes distinguish team work, automated checks, observed behaviour and remaining validation.
+I use AI tools for implementation and review, and I try to make my contribution clear alongside the work of teammates and existing projects. A working demonstration, source code and an honest account of what still needs testing matter more to me than a broad claim.
 
-For the mathematical research project, I initiated and supervised the workflow and selected outputs. The AI workflow produced the exploration, proofs, computation and manuscript. I did not independently derive every result. [Responsibility and workflow](https://github.com/LivingPixel-pixel/newman-polynomial-degree-obstructions/blob/main/docs/autonomous-research-workflow.md).
+For the mathematics project, the AI workflow produced the exploration, proofs, computation and manuscript. I did not independently derive every result. [Responsibility and workflow](https://github.com/LivingPixel-pixel/newman-polynomial-degree-obstructions/blob/main/docs/autonomous-research-workflow.md).
 
-For project collaboration, internships or talk invitations, [get in touch](https://kendedanielrethelyi.de/#contact).
+For collaboration, internships or talk invitations, [get in touch](https://kendedanielrethelyi.de/#contact).
