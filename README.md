@@ -14,6 +14,10 @@ Computer science student at KIT. I build software prototypes and lead teams in c
 
   <p><img src="assets/rubblebot-steering-profile.jpg" width="280" alt="RubbleBot CAD concept in a bent steering configuration."> <img src="assets/rubblebot-camera-front-profile.jpg" width="280" alt="Front view of the CAD concept showing the central camera mount and three supports."></p>
 
+- **[Misaligned](https://kende-daniel-rethelyi.itch.io/misaligned).** I lead the team developing this browser puzzle game, working on the concept, AI prompting, playtesting and spatial audio. We won **1st place at HACK//OPS Game Jam Karlsruhe 2026**.
+
+  <p><img src="assets/misaligned-vision-profile.jpg" width="280" alt="Misaligned gameplay showing the Vision exam and a folded hallway."> <img src="assets/misaligned-rotation-profile.jpg" width="280" alt="Misaligned gameplay showing the rotating corridor puzzle."></p>
+
 - [PionierGarage](https://pioniergarage.de/). Trainee supporting workshops and event organization for [GROW 2026/27](https://grow.pioniergarage.de/).
 
 ## Selected projects
@@ -21,10 +25,6 @@ Computer science student at KIT. I build software prototypes and lead teams in c
 - **[TrackGuard](https://github.com/LivingPixel-pixel/trackguard-localization).** Led the hackathon team building a camera-based vehicle localization prototype. The same-session development run recorded **17.5 cm position RMSE** on 411 published frames out of 460. [Replay and error charts](https://livingpixel-pixel.github.io/trackguard-localization/)
 
   <p><img src="assets/trackguard-replay.gif" width="280" alt="Replay of the TrackGuard development run with position and yaw error charts."> <img src="assets/schubki-hackathon-2026-profile.jpg" width="280" alt="TrackGuard project poster for the SchubKI National AI Hackathon 2026."></p>
-
-- **[Misaligned](https://kende-daniel-rethelyi.itch.io/misaligned).** Led the team behind the browser puzzle game that won **1st place at HACK//OPS Game Jam Karlsruhe 2026**. Worked on the concept, AI prompting, playtesting and spatial audio.
-
-  <p><img src="assets/misaligned-vision-profile.jpg" width="280" alt="Misaligned gameplay showing the Vision exam and a folded hallway."> <img src="assets/misaligned-rotation-profile.jpg" width="280" alt="Misaligned gameplay showing the rotating corridor puzzle."></p>
 
 - **[SilenceAI](https://github.com/Jokel8/silenceai).** Co-founded the sign-language recognition project, coordinated the team and presented the prototype. **GROW 2025/26 finalist at KIT.**
 
