@@ -18,7 +18,9 @@ Computer science student at KIT. I build software prototypes and lead teams in c
 
   <p><img src="assets/misaligned-vision-profile.jpg" width="280" alt="Misaligned gameplay showing the Vision exam and a folded hallway."> <img src="assets/misaligned-rotation-profile.jpg" width="280" alt="Misaligned gameplay showing the rotating corridor puzzle."></p>
 
-- [PionierGarage](https://pioniergarage.de/). Trainee supporting workshops and event organization for [GROW 2026/27](https://grow.pioniergarage.de/).
+- **[PionierGarage IT](https://pioniergarage.de/).** I work on the GROW platform. My four merged pull requests cover [account registration](https://github.com/pioniergarage/growx/pull/161), [consent handling](https://github.com/pioniergarage/growx/pull/152), [event pages](https://github.com/pioniergarage/growx/pull/160) and [event signups](https://github.com/pioniergarage/growx/pull/157). I also helped organize GROW workshops as a trainee.
+
+- **[Visavi](https://kendedanielrethelyi.de/#visavi).** I’m helping build a community where people applying for German work visas can share their experiences and support one another.
 
 ## Selected projects
 
